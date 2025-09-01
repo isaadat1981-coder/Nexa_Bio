@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nexa — Links</title>
+  <meta name="description" content="Nexa community links: Discord & YouTube" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    :root{
+      --bg1: #0b1020;
+      --bg2: #19132f;
+      --glass: rgba(255,255,255,0.04);
+      --accent-discord: #5865F2;
+      --accent-yt: #FF0000;
+      --muted: #94a3b8;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial;color:#e6eef8;background:linear-gradient(135deg,var(--bg1),var(--bg2));}
+
+    /* animated nebula background */
+    body{
+      display:flex;align-items:center;justify-content:center;padding:48px;overflow:hidden;
+      background-image:
+        radial-gradient(400px 400px at 10% 10%, rgba(99,102,241,0.14), transparent 12%),
+        radial-gradient(300px 300px at 90% 80%, rgba(236,72,153,0.12), transparent 12%),
+        linear-gradient(135deg,var(--bg1),var(--bg2));
+      background-blend-mode: screen, screen, normal;
+      background-size: 300% 300%, 300% 300%, 100% 100%;
+      animation: bgMove 18s ease-in-out infinite;
+    }
+    @keyframes bgMove{0%{background-position:0% 0%,0% 0%,0% 0%}50%{background-position:100% 100%,100% 100%,0% 0%}100%{background-position:0% 0%,0% 0%,0% 0%}}
+
+    .card{width:100%;max-width:760px;background:var(--glass);border-radius:18px;padding:36px;backdrop-filter:blur(12px);box-shadow:0 20px 60px rgba(2,6,23,0.6);position:relative;z-index:2}
+
+    .header{display:flex;align-items:center;gap:18px}
+    .logo{width:88px;height:88px;border-radius:18px;background:linear-gradient(135deg,var(--accent-discord),var(--accent-yt));display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700;color:white;box-shadow:0 10px 30px rgba(99,102,241,0.18)}
+    h1{margin:0;font-size:26px}
+    p.desc{margin:6px 0 0;color:var(--muted)}
+
+    .buttons{display:flex;flex-direction:column;gap:14px;margin-top:22px}
+    .btn{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:12px;color:#fff;font-weight:700;text-decoration:none;font-size:15px;box-shadow:0 8px 28px rgba(2,6,23,0.5);transition:transform .18s ease,box-shadow .18s ease}
+    .btn svg{width:22px;height:22px;flex-shrink:0}
+    .btn:hover{transform:translateY(-6px)}
+
+    .discord{background:var(--accent-discord)}
+    .youtube{background:var(--accent-yt)}
+
+    /* focus styles for accessibility */
+    .btn:focus{outline:3px solid rgba(255,255,255,0.12);outline-offset:4px}
+
+    .small{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Custom circular Nexa cursor */
+    /* Only hide the native cursor on devices that support hover (desktop). On touch devices we'll keep native cursor and hide custom cursor. */
+    @media (hover: hover) and (pointer: fine){
+      body{cursor:none}
+    }
+    .cursor{
+      position:fixed;top:0;left:0;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:14px;pointer-events:none;z-index:9999;transform:translate(-50%,-50%) scale(1);transition:transform .12s ease,opacity .12s ease,background-color .12s ease;box-shadow:0 10px 30px rgba(0,0,0,0.5)}
+    .cursor.hidden{opacity:0}
+    .cursor.hover{transform:translate(-50%,-50%) scale(1.25)}
+
+    /* hide our custom cursor on touch devices */
+    @media (hover: none) {
+      .cursor{display:none}
+    }
+
+    /* softer responsive adjustments */
+    @media (max-width:520px){.card{padding:20px}.logo{width:64px;height:64px;font-size:28px}.buttons{gap:12px}.btn{padding:12px;font-size:14px}}
+  </style>
+</head>
+<body>
+
+  <!-- Custom cursor element (will follow mouse on desktop) -->
+  <div class="cursor" aria-hidden="true" id="nexa-cursor">N</div>
+
+  <main class="card" role="main" aria-label="Nexa links card">
+    <header class="header">
+      <div class="logo" aria-hidden="true">N</div>
+      <div>
+        <h1>Nexa Community</h1>
+        <p class="desc">Join our Discord community or subscribe to our YouTube channel. Click a button to open the link.</p>
+      </div>
+    </header>
+
+    <nav class="buttons" aria-label="Primary links">
+      <a class="btn discord" href="https://discord.gg/9WQmhahGgR" target="_blank" rel="noopener noreferrer" aria-label="Open Nexa Discord server">
+        <!-- Discord icon (white) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M20.317 4.369a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.078.037c-.211.375-.444.864-.608 1.25-1.844-.276-3.68-.276-5.486 0-.164-.399-.41-.875-.622-1.25a.077.077 0 00-.078-.037c-1.693.32-3.34.888-4.885 1.515a.07.07 0 00-.032.027C2.96 9.045 2.364 13.58 2.669 18.063a.082.082 0 00.031.057c2.052 1.507 4.034 2.422 5.979 3.029a.078.078 0 00.084-.027c.461-.63.873-1.295 1.226-1.994a.076.076 0 00-.041-.106c-.652-.247-1.274-.55-1.872-.892a.077.077 0 01-.008-.128c.125-.093.25-.19.37-.287a.074.074 0 01.077-.01c3.927 1.791 8.18 1.791 12.061 0a.074.074 0 01.078.009c.12.098.244.194.37.288a.077.077 0 01-.006.127 12.298 12.298 0 01-1.873.891.077.077 0 00-.04.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028c1.962-.607 3.945-1.522 5.979-3.03a.077.077 0 00.031-.056c.5-6.876-.838-11.378-3.548-13.667a.061.061 0 00-.031-.03zM8.02 15.331c-1.183 0-2.157-1.087-2.157-2.419 0-1.331.955-2.418 2.157-2.418 1.212 0 2.176 1.096 2.157 2.418 0 1.332-.955 2.419-2.157 2.419zm7.974 0c-1.183 0-2.157-1.087-2.157-2.419 0-1.331.955-2.418 2.157-2.418 1.212 0 2.176 1.096 2.157 2.418 0 1.332-.945 2.419-2.157 2.419z"/></svg>
+        Nexa Discord Community Server
+      </a>
+
+      <a class="btn youtube" href="https://www.youtube.com/channel/UCI1a86UN48ne-1GdMcEQwIg" target="_blank" rel="noopener noreferrer" aria-label="Open Nexa YouTube channel">
+        <!-- YouTube icon (white) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M23.499 6.186a2.974 2.974 0 00-2.089-2.106C19.444 3.5 12 3.5 12 3.5s-6.9 0-8.91.48A2.974 2.974 0 001.0 6.186 31.533 31.533 0 000.5 12c0 0 0 3.575.5 5.814a2.974 2.974 0 002.089 2.106C5.1 20.5 12 20.5 12 20.5s6.9 0 8.91-.48a2.974 2.974 0 002.089-2.106A31.533 31.533 0 0023.5 12 31.533 31.533 0 0023.499 6.186zM9.75 15.568V8.432L15.818 12l-6.068 3.568z"/></svg>
+        Nexa Community Channel
+      </a>
+    </nav>
+
+    <p class="small">Made with ♥ for the Nexa family</p>
+  </main>
+
+  <script>
+    // Smooth cursor follow + hover effects
+    (function(){
+      const cursor = document.getElementById('nexa-cursor');
+      if(!cursor) return;
+
+      // style the cursor background via gradient to match brand
+      cursor.style.background = 'linear-gradient(135deg, var(--accent-discord), var(--accent-yt))';
+
+      // track real mouse position
+      let mouseX = window.innerWidth / 2, mouseY = window.innerHeight / 2;
+      let posX = mouseX, posY = mouseY;
+      const speed = 0.18; // 0-1, lower = smoother/slower
+
+      const onMove = (e) => { mouseX = e.clientX; mouseY = e.clientY; cursor.classList.remove('hidden'); };
+      document.addEventListener('mousemove', onMove);
+
+      // hide cursor when leaving window
+      document.addEventListener('mouseleave', ()=> cursor.classList.add('hidden'));
+      document.addEventListener('mouseenter', ()=> cursor.classList.remove('hidden'));
+
+      // scale cursor when hovering buttons
+      const buttons = document.querySelectorAll('.btn');
+      buttons.forEach(btn=>{
+        btn.addEventListener('mouseenter', ()=> cursor.classList.add('hover'));
+        btn.addEventListener('mouseleave', ()=> cursor.classList.remove('hover'));
+        // improve keyboard focus accessibility: show hover state when focused
+        btn.addEventListener('focus', ()=> cursor.classList.add('hover'));
+        btn.addEventListener('blur', ()=> cursor.classList.remove('hover'));
+      });
+
+      function raf(){
+        // lerp towards mouse
+        posX += (mouseX - posX) * speed;
+        posY += (mouseY - posY) * speed;
+        // apply transform (translate centers at 50% 50%)
+        cursor.style.transform = `translate(${posX}px, ${posY}px) translate(-50%, -50%)`;
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+
+      // On touch devices, hide custom cursor (CSS already hides it). Keep listeners minimal.
+    })();
+  </script>
+</body>
+</html>
